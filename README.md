@@ -1,3 +1,5 @@
+![GrooveZip · Project House](assets/project-house-hero.svg)
+
 <p align="center">
   <img src="docs/assets/logo.svg" width="100" height="100" alt="GrooveZip vinyl logo">
 </p>
